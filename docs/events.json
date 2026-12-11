@@ -1,53 +1,53 @@
 {
-  "updated": "2026-12-10T21:58:46+00:00",
-  "count": 319,
+  "updated": "2026-12-11T22:54:31+00:00",
+  "count": 311,
   "sources": [
     {
       "name": "Bachtrack",
       "status": "unavailable",
       "count": 0,
       "last_success": "2026-09-08T10:49:20+00:00",
-      "checked_at": "2026-12-10T21:58:46+00:00",
+      "checked_at": "2026-12-11T22:54:31+00:00",
       "message": "403 Client Error: Forbidden for url: https://bachtrack.com/search-concerts/city=london"
     },
     {
       "name": "Wigmore Hall",
       "status": "ok",
       "count": 11,
-      "last_success": "2026-12-10T21:58:46+00:00",
-      "checked_at": "2026-12-10T21:58:46+00:00",
+      "last_success": "2026-12-11T22:54:31+00:00",
+      "checked_at": "2026-12-11T22:54:31+00:00",
       "message": ""
     },
     {
       "name": "Barbican",
       "status": "ok",
       "count": 0,
-      "last_success": "2026-12-10T21:58:46+00:00",
-      "checked_at": "2026-12-10T21:58:46+00:00",
+      "last_success": "2026-12-11T22:54:31+00:00",
+      "checked_at": "2026-12-11T22:54:31+00:00",
       "message": ""
     },
     {
       "name": "Tate",
-      "status": "unavailable",
+      "status": "ok",
       "count": 8,
-      "last_success": "2026-12-09T19:59:40+00:00",
-      "checked_at": "2026-12-10T21:58:46+00:00",
-      "message": "No cards returned; source may be unavailable or changed"
+      "last_success": "2026-12-11T22:54:31+00:00",
+      "checked_at": "2026-12-11T22:54:31+00:00",
+      "message": ""
     },
     {
       "name": "National Gallery",
       "status": "ok",
       "count": 8,
-      "last_success": "2026-12-10T21:58:46+00:00",
-      "checked_at": "2026-12-10T21:58:46+00:00",
+      "last_success": "2026-12-11T22:54:31+00:00",
+      "checked_at": "2026-12-11T22:54:31+00:00",
       "message": ""
     },
     {
       "name": "Ticketmaster",
       "status": "ok",
       "count": 40,
-      "last_success": "2026-12-10T21:58:46+00:00",
-      "checked_at": "2026-12-10T21:58:46+00:00",
+      "last_success": "2026-12-11T22:54:31+00:00",
+      "checked_at": "2026-12-11T22:54:31+00:00",
       "message": ""
     },
     {
@@ -55,15 +55,15 @@
       "status": "ok",
       "count": 0,
       "last_success": "2026-09-08T10:27:36+00:00",
-      "checked_at": "2026-12-10T21:58:46+00:00",
+      "checked_at": "2026-12-11T22:54:31+00:00",
       "message": ""
     },
     {
       "name": "V&A",
       "status": "ok",
       "count": 3,
-      "last_success": "2026-12-10T21:58:46+00:00",
-      "checked_at": "2026-12-10T21:58:46+00:00",
+      "last_success": "2026-12-11T22:54:31+00:00",
+      "checked_at": "2026-12-11T22:54:31+00:00",
       "message": ""
     },
     {
@@ -71,7 +71,7 @@
       "status": "unavailable",
       "count": 4,
       "last_success": "2026-12-08T17:41:55+00:00",
-      "checked_at": "2026-12-10T21:58:46+00:00",
+      "checked_at": "2026-12-11T22:54:31+00:00",
       "message": "No cards returned; source may be unavailable or changed"
     },
     {
@@ -79,47 +79,47 @@
       "status": "unavailable",
       "count": 0,
       "last_success": "2026-09-08T10:49:20+00:00",
-      "checked_at": "2026-12-10T21:58:46+00:00",
+      "checked_at": "2026-12-11T22:54:31+00:00",
       "message": "403 Client Error: Forbidden for url: https://www.serpentinegalleries.org/whats-on/"
     },
     {
       "name": "Whitechapel Gallery",
       "status": "ok",
       "count": 5,
-      "last_success": "2026-12-10T21:58:46+00:00",
-      "checked_at": "2026-12-10T21:58:46+00:00",
+      "last_success": "2026-12-11T22:54:31+00:00",
+      "checked_at": "2026-12-11T22:54:31+00:00",
       "message": ""
     },
     {
       "name": "The Photographers' Gallery",
       "status": "ok",
       "count": 7,
-      "last_success": "2026-12-10T21:58:46+00:00",
-      "checked_at": "2026-12-10T21:58:46+00:00",
+      "last_success": "2026-12-11T22:54:31+00:00",
+      "checked_at": "2026-12-11T22:54:31+00:00",
       "message": ""
     },
     {
       "name": "Courtauld Gallery",
       "status": "ok",
       "count": 1,
-      "last_success": "2026-12-10T21:58:46+00:00",
-      "checked_at": "2026-12-10T21:58:46+00:00",
+      "last_success": "2026-12-11T22:54:31+00:00",
+      "checked_at": "2026-12-11T22:54:31+00:00",
       "message": ""
     },
     {
       "name": "Ticketmaster Jazz",
       "status": "ok",
-      "count": 180,
-      "last_success": "2026-12-10T21:58:46+00:00",
-      "checked_at": "2026-12-10T21:58:46+00:00",
+      "count": 174,
+      "last_success": "2026-12-11T22:54:31+00:00",
+      "checked_at": "2026-12-11T22:54:31+00:00",
       "message": ""
     },
     {
       "name": "Vortex",
       "status": "ok",
-      "count": 44,
-      "last_success": "2026-12-10T21:58:46+00:00",
-      "checked_at": "2026-12-10T21:58:46+00:00",
+      "count": 42,
+      "last_success": "2026-12-11T22:54:31+00:00",
+      "checked_at": "2026-12-11T22:54:31+00:00",
       "message": ""
     },
     {
@@ -127,7 +127,7 @@
       "status": "unavailable",
       "count": 0,
       "last_success": "2026-10-23T11:03:44+00:00",
-      "checked_at": "2026-12-10T21:58:46+00:00",
+      "checked_at": "2026-12-11T22:54:31+00:00",
       "message": "403 Client Error: Forbidden for url: https://www.ronniescotts.co.uk/find-a-show"
     },
     {
@@ -135,15 +135,15 @@
       "status": "unavailable",
       "count": 0,
       "last_success": null,
-      "checked_at": "2026-12-10T21:58:46+00:00",
-      "message": "No dated event cards returned"
+      "checked_at": "2026-12-11T22:54:31+00:00",
+      "message": "403 Client Error: Forbidden for url: https://earthackney.co.uk/events/"
     },
     {
       "name": "Serious",
       "status": "unavailable",
       "count": 10,
       "last_success": "2026-12-09T19:59:40+00:00",
-      "checked_at": "2026-12-10T21:58:46+00:00",
+      "checked_at": "2026-12-11T22:54:31+00:00",
       "message": "403 Client Error: Forbidden for url: https://serious.org.uk/whats-on/upcoming-events"
     }
   ],
@@ -163,7 +163,7 @@
       "price": "",
       "url": "https://thephotographersgallery.org.uk/whats-on/ninagawa-mika-captive-blooms",
       "source": "The Photographers' Gallery",
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false,
       "collection": "exhibition",
       "genre": "",
@@ -187,7 +187,7 @@
       "price": "",
       "url": "https://courtauld.ac.uk/whats-on/exh-salman-toor-someone-like-you/",
       "source": "Courtauld Gallery",
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false,
       "collection": "exhibition",
       "genre": "",
@@ -211,7 +211,7 @@
       "price": "",
       "url": "https://www.whitechapelgallery.org/exhibitions/cecilia-vicuna/",
       "source": "Whitechapel Gallery",
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false,
       "collection": "exhibition",
       "genre": "",
@@ -235,7 +235,7 @@
       "price": "",
       "url": "https://www.whitechapelgallery.org/exhibitions/cecilia-vicuna-foraging-quipu/",
       "source": "Whitechapel Gallery",
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false,
       "collection": "exhibition",
       "genre": "",
@@ -259,7 +259,7 @@
       "price": "",
       "url": "https://www.whitechapelgallery.org/exhibitions/screen-portraits-whitechapel-gallery-artists-part-2/",
       "source": "Whitechapel Gallery",
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false,
       "collection": "exhibition",
       "genre": "",
@@ -283,7 +283,7 @@
       "price": "",
       "url": "https://thephotographersgallery.org.uk/whats-on/sanle-sory-colour-years",
       "source": "The Photographers' Gallery",
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false,
       "collection": "exhibition",
       "genre": "",
@@ -307,7 +307,7 @@
       "price": "",
       "url": "https://thephotographersgallery.org.uk/whats-on/william-eggleston-all-goes-unnoticed",
       "source": "The Photographers' Gallery",
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false,
       "collection": "exhibition",
       "genre": "",
@@ -331,7 +331,7 @@
       "price": "",
       "url": "https://thephotographersgallery.org.uk/whats-on/snap-happy-how-children-became-photographers",
       "source": "The Photographers' Gallery",
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false,
       "collection": "exhibition",
       "genre": "",
@@ -355,7 +355,7 @@
       "price": "",
       "url": "https://www.whitechapelgallery.org/exhibitions/the-film-london-jarman-award-2026/",
       "source": "Whitechapel Gallery",
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false,
       "collection": "exhibition",
       "genre": "",
@@ -379,7 +379,7 @@
       "price": "",
       "url": "https://thephotographersgallery.org.uk/whats-on/juno-calypso-empty-pleasures",
       "source": "The Photographers' Gallery",
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false,
       "collection": "exhibition",
       "genre": "",
@@ -387,233 +387,6 @@
       "reasons": [
         "런던 전시"
       ]
-    },
-    {
-      "id": "bbb2b23ca428",
-      "category": "music",
-      "title": "Live Jazz from the Piano Bar at Red Room Studios, Soho",
-      "subtitle": "",
-      "type": "Jazz",
-      "venue": "Piano Bar Soho",
-      "area": "London",
-      "date_text": "",
-      "start": "2026-12-10",
-      "end": "2026-12-10",
-      "time": "18:30",
-      "price": "",
-      "url": "https://www.universe.com/events/live-jazz-from-the-piano-bar-at-red-room-studios-soho-tickets-ZD6FXL?ref=ticketmaster",
-      "source": "Ticketmaster Jazz",
-      "artists": [
-        "Piano Bar Soho",
-        "Soho Live Music Club",
-        "Soho Jazz Festival"
-      ],
-      "genres": [
-        "Jazz",
-        "Jazz"
-      ],
-      "genre": "Jazz",
-      "collection": "jazz",
-      "featured": false,
-      "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
-      "stale": false
-    },
-    {
-      "id": "a0e6fb6a8eb9",
-      "category": "music",
-      "title": "The Funk of Chaka Khan",
-      "subtitle": "",
-      "type": "Jazz",
-      "venue": "Jazz Cafe",
-      "area": "London",
-      "date_text": "",
-      "start": "2026-12-10",
-      "end": "2026-12-10",
-      "time": "19:00",
-      "price": "",
-      "url": "https://www.universe.com/events/the-funk-of-chaka-khan-tickets-PT6RKH?ref=ticketmaster",
-      "source": "Ticketmaster Jazz",
-      "artists": [
-        "The Funk of Chaka Khan"
-      ],
-      "genres": [
-        "Jazz",
-        "Jazz Funk"
-      ],
-      "genre": "Jazz",
-      "collection": "jazz",
-      "featured": false,
-      "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
-      "stale": false
-    },
-    {
-      "id": "76a466d11c05",
-      "category": "music",
-      "title": "Gerald Finley",
-      "subtitle": "bass-baritone, ;, Julius Drake",
-      "type": "Classical",
-      "venue": "Wigmore Hall",
-      "area": "London",
-      "date_text": "10.12.2026 19:30",
-      "start": "2026-12-10",
-      "end": "2026-12-10",
-      "time": "19:30",
-      "price": "",
-      "url": "https://www.wigmore-hall.org.uk/whats-on/202612101930",
-      "source": "Wigmore Hall",
-      "last_seen": "2026-12-10T21:58:46+00:00",
-      "stale": false,
-      "collection": "classical",
-      "genre": "Classical",
-      "featured": false,
-      "reasons": []
-    },
-    {
-      "id": "985965afbdd3",
-      "category": "music",
-      "title": "Frank Carlberg with the Trinity Laban Jazz Orchestra (Two Shows)",
-      "subtitle": "",
-      "type": "Jazz",
-      "venue": "Vortex Jazz Club",
-      "area": "London",
-      "date_text": "",
-      "start": "2026-12-10",
-      "end": "2026-12-10",
-      "time": "19:30",
-      "price": "",
-      "url": "https://www.universe.com/events/frank-carlberg-with-the-trinity-laban-jazz-orchestra-two-shows-tickets-CL4BRW?ref=ticketmaster",
-      "source": "Ticketmaster Jazz",
-      "artists": [
-        "Frank Carlberg"
-      ],
-      "genres": [
-        "Jazz",
-        "Jazz"
-      ],
-      "genre": "Jazz",
-      "collection": "jazz",
-      "featured": false,
-      "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
-      "stale": false
-    },
-    {
-      "id": "249b5b5b1cec",
-      "category": "music",
-      "title": "Frank Carlberg with the Trinity Laban Jazz Orchestra (Two Shows)",
-      "subtitle": "",
-      "type": "Jazz",
-      "venue": "Vortex",
-      "area": "London",
-      "date_text": "",
-      "start": "2026-12-10",
-      "end": "2026-12-10",
-      "time": "19:30",
-      "price": "Standard £18 / Vortex Members £14 / Students & UC beneficiaries £12",
-      "url": "https://www.vortexjazz.co.uk/event/frank-carlberg-with-the-trinity-laban-jazz-orchestra-two-shows/",
-      "source": "Vortex",
-      "jazz_venue_listing": true,
-      "last_seen": "2026-12-10T21:58:46+00:00",
-      "stale": false,
-      "collection": "jazz",
-      "genre": "Jazz",
-      "featured": false,
-      "reasons": [
-        "재즈 클럽 프로그램 · 소울·퓨전 등 포함"
-      ]
-    },
-    {
-      "id": "5c7bcdb18059",
-      "category": "music",
-      "title": "Live Jazz from the Piano Bar at Red Room Studios, Soho",
-      "subtitle": "",
-      "type": "Jazz",
-      "venue": "Piano Bar Soho",
-      "area": "London",
-      "date_text": "",
-      "start": "2026-12-10",
-      "end": "2026-12-10",
-      "time": "20:30",
-      "price": "",
-      "url": "https://www.universe.com/events/live-jazz-from-the-piano-bar-at-red-room-studios-soho-tickets-ZD6FXL?ref=ticketmaster",
-      "source": "Ticketmaster Jazz",
-      "artists": [
-        "Piano Bar Soho",
-        "Soho Live Music Club",
-        "Soho Jazz Festival"
-      ],
-      "genres": [
-        "Jazz",
-        "Jazz"
-      ],
-      "genre": "Jazz",
-      "collection": "jazz",
-      "featured": false,
-      "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
-      "stale": false
-    },
-    {
-      "id": "f693458fc688",
-      "category": "music",
-      "title": "Frank Carlberg with the Trinity Laban Jazz Orchestra (Two Shows)",
-      "subtitle": "",
-      "type": "Jazz",
-      "venue": "Vortex Jazz Club",
-      "area": "London",
-      "date_text": "",
-      "start": "2026-12-10",
-      "end": "2026-12-10",
-      "time": "21:30",
-      "price": "",
-      "url": "https://www.universe.com/events/frank-carlberg-with-the-trinity-laban-jazz-orchestra-two-shows-tickets-CL4BRW?ref=ticketmaster",
-      "source": "Ticketmaster Jazz",
-      "artists": [
-        "Frank Carlberg"
-      ],
-      "genres": [
-        "Jazz",
-        "Jazz"
-      ],
-      "genre": "Jazz",
-      "collection": "jazz",
-      "featured": false,
-      "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
-      "stale": false
-    },
-    {
-      "id": "15a3b4c10fa2",
-      "category": "music",
-      "title": "Live Jazz from the Piano Bar at Red Room Studios, Soho",
-      "subtitle": "",
-      "type": "Jazz",
-      "venue": "Piano Bar Soho",
-      "area": "London",
-      "date_text": "",
-      "start": "2026-12-11",
-      "end": "2026-12-11",
-      "time": "18:30",
-      "price": "",
-      "url": "https://www.universe.com/events/live-jazz-from-the-piano-bar-at-red-room-studios-soho-tickets-ZD6FXL?ref=ticketmaster",
-      "source": "Ticketmaster Jazz",
-      "artists": [
-        "Piano Bar Soho",
-        "Soho Live Music Club",
-        "Soho Jazz Festival"
-      ],
-      "genres": [
-        "Jazz",
-        "Jazz"
-      ],
-      "genre": "Jazz",
-      "collection": "jazz",
-      "featured": false,
-      "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
-      "stale": false
     },
     {
       "id": "c7d38cf03123",
@@ -630,37 +403,12 @@
       "price": "",
       "url": "https://www.wigmore-hall.org.uk/whats-on/202612111930",
       "source": "Wigmore Hall",
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false,
       "collection": "classical",
       "genre": "Classical",
       "featured": false,
       "reasons": []
-    },
-    {
-      "id": "f595eb32e618",
-      "category": "music",
-      "title": "Queer Jazz Ensemble",
-      "subtitle": "",
-      "type": "Jazz",
-      "venue": "Vortex",
-      "area": "London",
-      "date_text": "",
-      "start": "2026-12-11",
-      "end": "2026-12-11",
-      "time": "19:45",
-      "price": "Standard £17 / Vortex Members £14 / Students & UC beneficiaries £12",
-      "url": "https://www.vortexjazz.co.uk/event/queer-jazz-christmas-party-jam-2/",
-      "source": "Vortex",
-      "jazz_venue_listing": true,
-      "last_seen": "2026-12-10T21:58:46+00:00",
-      "stale": false,
-      "collection": "jazz",
-      "genre": "Jazz",
-      "featured": false,
-      "reasons": [
-        "재즈 클럽 프로그램 · 소울·퓨전 등 포함"
-      ]
     },
     {
       "id": "51f74f19d8c8",
@@ -690,7 +438,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -720,7 +468,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -738,7 +486,7 @@
       "price": "",
       "url": "https://www.wigmore-hall.org.uk/whats-on/202612121930",
       "source": "Wigmore Hall",
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false,
       "collection": "classical",
       "genre": "Classical",
@@ -771,7 +519,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -790,7 +538,7 @@
       "url": "https://www.vortexjazz.co.uk/event/mark-lockheart-shapeshifter-trio-2/",
       "source": "Vortex",
       "jazz_venue_listing": true,
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false,
       "collection": "jazz",
       "genre": "Jazz",
@@ -826,7 +574,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -844,7 +592,7 @@
       "price": "",
       "url": "https://www.wigmore-hall.org.uk/whats-on/202612131130",
       "source": "Wigmore Hall",
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false,
       "collection": "classical",
       "genre": "Classical",
@@ -866,7 +614,7 @@
       "price": "",
       "url": "https://www.wigmore-hall.org.uk/whats-on/202612131930",
       "source": "Wigmore Hall",
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false,
       "collection": "classical",
       "genre": "Classical",
@@ -889,7 +637,7 @@
       "url": "https://www.vortexjazz.co.uk/event/vortex-jam-session-10-2026-09-06-2026-09-13-2026-12-13/",
       "source": "Vortex",
       "jazz_venue_listing": true,
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false,
       "collection": "jazz",
       "genre": "Jazz",
@@ -936,7 +684,7 @@
       "price": "",
       "url": "https://www.wigmore-hall.org.uk/whats-on/202612141300",
       "source": "Wigmore Hall",
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false,
       "collection": "classical",
       "genre": "Classical",
@@ -958,7 +706,7 @@
       "price": "",
       "url": "https://www.wigmore-hall.org.uk/whats-on/202612141930",
       "source": "Wigmore Hall",
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false,
       "collection": "classical",
       "genre": "Classical",
@@ -989,7 +737,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -1019,7 +767,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -1050,7 +798,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -1080,7 +828,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -1099,7 +847,7 @@
       "url": "https://www.vortexjazz.co.uk/event/ted-morcaldi-huw-v-williams/",
       "source": "Vortex",
       "jazz_venue_listing": true,
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false,
       "collection": "jazz",
       "genre": "Jazz",
@@ -1123,7 +871,7 @@
       "price": "",
       "url": "https://www.wigmore-hall.org.uk/whats-on/202612151930",
       "source": "Wigmore Hall",
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false,
       "collection": "classical",
       "genre": "Classical",
@@ -1146,7 +894,7 @@
       "url": "https://www.vortexjazz.co.uk/event/being-human-minar-of-dreams-album-launch/",
       "source": "Vortex",
       "jazz_venue_listing": true,
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false,
       "collection": "jazz",
       "genre": "Jazz",
@@ -1183,7 +931,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -1213,7 +961,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -1244,7 +992,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -1263,7 +1011,7 @@
       "url": "https://www.vortexjazz.co.uk/event/jarvis-power-quintet/",
       "source": "Vortex",
       "jazz_venue_listing": true,
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false,
       "collection": "jazz",
       "genre": "Jazz",
@@ -1287,7 +1035,7 @@
       "price": "",
       "url": "https://www.wigmore-hall.org.uk/whats-on/202612161930",
       "source": "Wigmore Hall",
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false,
       "collection": "classical",
       "genre": "Classical",
@@ -1310,7 +1058,7 @@
       "url": "https://www.vortexjazz.co.uk/event/finn-carter-matt-carmichael-alex-hitchcock/",
       "source": "Vortex",
       "jazz_venue_listing": true,
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false,
       "collection": "jazz",
       "genre": "Jazz",
@@ -1347,7 +1095,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -1378,7 +1126,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -1408,7 +1156,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -1427,7 +1175,7 @@
       "url": "https://www.vortexjazz.co.uk/event/downstairs-living-room-rebecka-edlund-rob-luft/",
       "source": "Vortex",
       "jazz_venue_listing": true,
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false,
       "collection": "jazz",
       "genre": "Jazz",
@@ -1462,7 +1210,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -1480,7 +1228,7 @@
       "price": "",
       "url": "https://www.wigmore-hall.org.uk/whats-on/202612171930",
       "source": "Wigmore Hall",
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false,
       "collection": "classical",
       "genre": "Classical",
@@ -1513,7 +1261,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -1532,7 +1280,7 @@
       "url": "https://www.vortexjazz.co.uk/event/andrew-linham-jazz-orchestra-christ-mess-extravaganza-2/",
       "source": "Vortex",
       "jazz_venue_listing": true,
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false,
       "collection": "jazz",
       "genre": "Jazz",
@@ -1569,7 +1317,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -1598,7 +1346,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -1628,7 +1376,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -1658,7 +1406,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -1676,7 +1424,7 @@
       "price": "",
       "url": "https://www.wigmore-hall.org.uk/whats-on/202612181900",
       "source": "Wigmore Hall",
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false,
       "collection": "classical",
       "genre": "Classical",
@@ -1709,7 +1457,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -1728,7 +1476,7 @@
       "url": "https://www.vortexjazz.co.uk/event/sam-leaks-looking-glass/",
       "source": "Vortex",
       "jazz_venue_listing": true,
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false,
       "collection": "jazz",
       "genre": "Jazz",
@@ -1764,7 +1512,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -1794,7 +1542,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -1824,8 +1572,30 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
+    },
+    {
+      "id": "451bbe8c81ed",
+      "category": "music",
+      "title": "Boris Giltburg",
+      "subtitle": "piano",
+      "type": "Classical",
+      "venue": "Wigmore Hall",
+      "area": "London",
+      "date_text": "19.12.2026 19:30",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "time": "19:30",
+      "price": "",
+      "url": "https://www.wigmore-hall.org.uk/whats-on/202612191930",
+      "source": "Wigmore Hall",
+      "last_seen": "2026-12-11T22:54:31+00:00",
+      "stale": false,
+      "collection": "classical",
+      "genre": "Classical",
+      "featured": false,
+      "reasons": []
     },
     {
       "id": "18a42ea537f1",
@@ -1843,7 +1613,7 @@
       "url": "https://www.vortexjazz.co.uk/event/brandon-allen-quartet-2/",
       "source": "Vortex",
       "jazz_venue_listing": true,
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false,
       "collection": "jazz",
       "genre": "Jazz",
@@ -1879,7 +1649,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -1898,7 +1668,7 @@
       "url": "https://www.vortexjazz.co.uk/event/mopomoso-international-free-improvised-music-mid-winter-party/",
       "source": "Vortex",
       "jazz_venue_listing": true,
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false,
       "collection": "jazz",
       "genre": "Jazz",
@@ -1933,7 +1703,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -1952,7 +1722,7 @@
       "url": "https://www.vortexjazz.co.uk/event/vortex-jam-session-10-2026-09-06-2026-09-13-2026-12-20/",
       "source": "Vortex",
       "jazz_venue_listing": true,
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false,
       "collection": "jazz",
       "genre": "Jazz",
@@ -1987,7 +1757,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -2006,7 +1776,7 @@
       "url": "https://www.vortexjazz.co.uk/event/terence-collie-quartet/",
       "source": "Vortex",
       "jazz_venue_listing": true,
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false,
       "collection": "jazz",
       "genre": "Jazz",
@@ -2042,7 +1812,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -2061,7 +1831,7 @@
       "url": "https://www.vortexjazz.co.uk/event/alexandra-ridout-joey-curreri-quartet/",
       "source": "Vortex",
       "jazz_venue_listing": true,
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false,
       "collection": "jazz",
       "genre": "Jazz",
@@ -2096,7 +1866,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -2115,7 +1885,7 @@
       "url": "https://www.vortexjazz.co.uk/event/roella-oloro-trio-3/",
       "source": "Vortex",
       "jazz_venue_listing": true,
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false,
       "collection": "jazz",
       "genre": "Jazz",
@@ -2140,7 +1910,7 @@
       "url": "https://www.vortexjazz.co.uk/event/kassa-green-jakcsi-kassa-gj-quartet/",
       "source": "Vortex",
       "jazz_venue_listing": true,
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false,
       "collection": "jazz",
       "genre": "Jazz",
@@ -2175,7 +1945,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -2194,7 +1964,7 @@
       "url": "https://www.vortexjazz.co.uk/event/julian-siegel-quartet-18/",
       "source": "Vortex",
       "jazz_venue_listing": true,
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false,
       "collection": "jazz",
       "genre": "Jazz",
@@ -2229,7 +1999,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -2258,7 +2028,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -2287,7 +2057,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -2306,7 +2076,7 @@
       "url": "https://www.vortexjazz.co.uk/event/gilad-atzmon-organology/",
       "source": "Vortex",
       "jazz_venue_listing": true,
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false,
       "collection": "jazz",
       "genre": "Jazz",
@@ -2341,7 +2111,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -2371,7 +2141,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -2390,7 +2160,7 @@
       "url": "https://www.vortexjazz.co.uk/event/john-etheridge-and-vimala-rowe-7/",
       "source": "Vortex",
       "jazz_venue_listing": true,
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false,
       "collection": "jazz",
       "genre": "Jazz",
@@ -2415,7 +2185,7 @@
       "url": "https://www.vortexjazz.co.uk/event/david-preston-tom-cawley-robin-mullarkey-jeremy-stacey/",
       "source": "Vortex",
       "jazz_venue_listing": true,
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false,
       "collection": "jazz",
       "genre": "Jazz",
@@ -2451,7 +2221,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -2480,7 +2250,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -2499,7 +2269,7 @@
       "url": "https://www.vortexjazz.co.uk/event/miles-mindlin-and-friends/",
       "source": "Vortex",
       "jazz_venue_listing": true,
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false,
       "collection": "jazz",
       "genre": "Jazz",
@@ -2524,7 +2294,7 @@
       "url": "https://www.vortexjazz.co.uk/event/ian-shaws-new-years-eve-bash-8/",
       "source": "Vortex",
       "jazz_venue_listing": true,
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false,
       "collection": "jazz",
       "genre": "Jazz",
@@ -2549,7 +2319,7 @@
       "url": "https://www.vortexjazz.co.uk/event/the-procrastinators-nye-party/",
       "source": "Vortex",
       "jazz_venue_listing": true,
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false,
       "collection": "jazz",
       "genre": "Jazz",
@@ -2585,7 +2355,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -2614,7 +2384,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -2633,7 +2403,7 @@
       "url": "https://www.vortexjazz.co.uk/event/tony-kofi-and-the-organisation-celebrates-lou-donaldson-2/",
       "source": "Vortex",
       "jazz_venue_listing": true,
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false,
       "collection": "jazz",
       "genre": "Jazz",
@@ -2669,7 +2439,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -2687,8 +2457,8 @@
       "price": "",
       "url": "https://www.tate.org.uk/whats-on/tate-modern/frida-kahlo-the-making-of-an-icon",
       "source": "Tate",
-      "last_seen": "2026-12-09T19:59:40+00:00",
-      "stale": true,
+      "last_seen": "2026-12-11T22:54:31+00:00",
+      "stale": false,
       "collection": "exhibition",
       "genre": "",
       "featured": false,
@@ -2722,7 +2492,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -2751,7 +2521,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -2780,7 +2550,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -2809,7 +2579,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -2828,7 +2598,7 @@
       "url": "https://www.vortexjazz.co.uk/event/george-johnson/",
       "source": "Vortex",
       "jazz_venue_listing": true,
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false,
       "collection": "jazz",
       "genre": "Jazz",
@@ -2863,7 +2633,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -2892,7 +2662,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -2921,7 +2691,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -2950,7 +2720,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -2969,7 +2739,7 @@
       "url": "https://www.vortexjazz.co.uk/event/scott-stroman-birth-of-the-cool-two-shows/",
       "source": "Vortex",
       "jazz_venue_listing": true,
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false,
       "collection": "jazz",
       "genre": "Jazz",
@@ -3004,7 +2774,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -3034,7 +2804,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -3063,7 +2833,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -3082,7 +2852,7 @@
       "url": "https://www.vortexjazz.co.uk/event/uphill-game-with-special-guest-ed-jones/",
       "source": "Vortex",
       "jazz_venue_listing": true,
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false,
       "collection": "jazz",
       "genre": "Jazz",
@@ -3118,7 +2888,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -3136,7 +2906,7 @@
       "price": "Weekday £22.50 / Weekend £24.50",
       "url": "https://www.vam.ac.uk/exhibitions/the-music-is-black-a-british-story",
       "source": "V&A",
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false,
       "collection": "exhibition",
       "genre": "",
@@ -3160,7 +2930,7 @@
       "price": "£17.00",
       "url": "https://www.vam.ac.uk/exhibitions/rising-voices-contemporary-art-from-asia-australia-and-the-pacific",
       "source": "V&A",
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false,
       "collection": "exhibition",
       "genre": "",
@@ -3220,7 +2990,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -3250,7 +3020,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -3279,7 +3049,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -3298,7 +3068,7 @@
       "url": "https://www.vortexjazz.co.uk/event/ninanda/",
       "source": "Vortex",
       "jazz_venue_listing": true,
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false,
       "collection": "jazz",
       "genre": "Jazz",
@@ -3333,7 +3103,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -3364,7 +3134,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -3383,7 +3153,7 @@
       "url": "https://www.vortexjazz.co.uk/event/yarde-brice-ibbetson/",
       "source": "Vortex",
       "jazz_venue_listing": true,
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false,
       "collection": "jazz",
       "genre": "Jazz",
@@ -3418,7 +3188,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -3449,7 +3219,7 @@
       "reasons": [
         "한국 아티스트 관심 목록: aespa"
       ],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -3478,7 +3248,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -3497,7 +3267,7 @@
       "url": "https://www.vortexjazz.co.uk/event/emma-rawicz-paintbox/",
       "source": "Vortex",
       "jazz_venue_listing": true,
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false,
       "collection": "jazz",
       "genre": "Jazz",
@@ -3521,8 +3291,8 @@
       "price": "",
       "url": "https://www.tate.org.uk/whats-on/tate-modern/ana-mendieta",
       "source": "Tate",
-      "last_seen": "2026-12-09T19:59:40+00:00",
-      "stale": true,
+      "last_seen": "2026-12-11T22:54:31+00:00",
+      "stale": false,
       "collection": "exhibition",
       "genre": "",
       "featured": false,
@@ -3580,7 +3350,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -3610,7 +3380,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -3639,7 +3409,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -3668,7 +3438,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -3698,7 +3468,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -3727,7 +3497,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -3757,7 +3527,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -3786,7 +3556,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -3815,7 +3585,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -3844,7 +3614,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -3873,7 +3643,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -3902,7 +3672,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -3931,7 +3701,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -3960,7 +3730,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -3989,7 +3759,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -4018,7 +3788,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -4037,7 +3807,7 @@
       "url": "https://www.vortexjazz.co.uk/event/ineza-womens-words-sisters-stories-3/",
       "source": "Vortex",
       "jazz_venue_listing": true,
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false,
       "collection": "jazz",
       "genre": "Jazz",
@@ -4072,7 +3842,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -4125,7 +3895,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -4144,7 +3914,7 @@
       "url": "https://www.vortexjazz.co.uk/event/calum-gourlay-big-band-celebrating-burns-night/",
       "source": "Vortex",
       "jazz_venue_listing": true,
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false,
       "collection": "jazz",
       "genre": "Jazz",
@@ -4179,7 +3949,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -4211,7 +3981,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -4240,7 +4010,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -4269,7 +4039,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -4319,7 +4089,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -4348,7 +4118,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -4367,7 +4137,7 @@
       "url": "https://www.vortexjazz.co.uk/event/marlon-the-pannist/",
       "source": "Vortex",
       "jazz_venue_listing": true,
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false,
       "collection": "jazz",
       "genre": "Jazz",
@@ -4402,7 +4172,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -4431,7 +4201,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -4460,7 +4230,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -4479,7 +4249,7 @@
       "url": "https://www.vortexjazz.co.uk/event/orlando-le-fleming-trio-2/",
       "source": "Vortex",
       "jazz_venue_listing": true,
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false,
       "collection": "jazz",
       "genre": "Jazz",
@@ -4514,7 +4284,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -4532,7 +4302,7 @@
       "price": "£",
       "url": "https://www.nationalgallery.org.uk/exhibitions/renoir-and-love",
       "source": "National Gallery",
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false,
       "collection": "exhibition",
       "genre": "",
@@ -4567,7 +4337,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -4596,7 +4366,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -4615,7 +4385,7 @@
       "url": "https://www.vortexjazz.co.uk/event/lior-solomons-wise-quartet-2/",
       "source": "Vortex",
       "jazz_venue_listing": true,
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false,
       "collection": "jazz",
       "genre": "Jazz",
@@ -4650,7 +4420,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -4679,7 +4449,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -4708,7 +4478,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -4726,7 +4496,7 @@
       "price": "Free",
       "url": "https://www.nationalgallery.org.uk/exhibitions/yinka-shonibare-and-thomas-gainsborough-a-conversation",
       "source": "National Gallery",
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false,
       "collection": "exhibition",
       "genre": "",
@@ -4761,7 +4531,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -4780,7 +4550,7 @@
       "url": "https://www.vortexjazz.co.uk/event/miles-spilsbury-2/",
       "source": "Vortex",
       "jazz_venue_listing": true,
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false,
       "collection": "jazz",
       "genre": "Jazz",
@@ -4815,7 +4585,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -4834,7 +4604,7 @@
       "url": "https://www.vortexjazz.co.uk/event/lukas-derungs-quintet-3/",
       "source": "Vortex",
       "jazz_venue_listing": true,
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false,
       "collection": "jazz",
       "genre": "Jazz",
@@ -4869,7 +4639,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -4888,7 +4658,7 @@
       "url": "https://www.vortexjazz.co.uk/event/jure-pukl-analog-ai/",
       "source": "Vortex",
       "jazz_venue_listing": true,
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false,
       "collection": "jazz",
       "genre": "Jazz",
@@ -4923,7 +4693,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -4952,7 +4722,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -4982,7 +4752,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -5000,8 +4770,8 @@
       "price": "",
       "url": "https://www.tate.org.uk/whats-on/tate-britain/the-90s",
       "source": "Tate",
-      "last_seen": "2026-12-09T19:59:40+00:00",
-      "stale": true,
+      "last_seen": "2026-12-11T22:54:31+00:00",
+      "stale": false,
       "collection": "exhibition",
       "genre": "",
       "featured": false,
@@ -5058,7 +4828,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -5087,7 +4857,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -5116,7 +4886,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -5145,7 +4915,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -5174,7 +4944,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -5193,7 +4963,7 @@
       "url": "https://www.vortexjazz.co.uk/event/y-otis/",
       "source": "Vortex",
       "jazz_venue_listing": true,
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false,
       "collection": "jazz",
       "genre": "Jazz",
@@ -5228,7 +4998,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -5257,7 +5027,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -5276,7 +5046,7 @@
       "url": "https://www.vortexjazz.co.uk/event/harry-diplock/",
       "source": "Vortex",
       "jazz_venue_listing": true,
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false,
       "collection": "jazz",
       "genre": "Jazz",
@@ -5311,7 +5081,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -5340,7 +5110,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -5369,7 +5139,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -5398,7 +5168,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -5427,7 +5197,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -5456,7 +5226,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -5485,7 +5255,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -5514,7 +5284,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -5532,8 +5302,8 @@
       "price": "",
       "url": "https://www.tate.org.uk/whats-on/tate-modern/light-and-magic",
       "source": "Tate",
-      "last_seen": "2026-12-09T19:59:40+00:00",
-      "stale": true,
+      "last_seen": "2026-12-11T22:54:31+00:00",
+      "stale": false,
       "collection": "exhibition",
       "genre": "",
       "featured": false,
@@ -5556,8 +5326,8 @@
       "price": "",
       "url": "https://www.tate.org.uk/whats-on/tate-modern/monet",
       "source": "Tate",
-      "last_seen": "2026-12-09T19:59:40+00:00",
-      "stale": true,
+      "last_seen": "2026-12-11T22:54:31+00:00",
+      "stale": false,
       "collection": "exhibition",
       "genre": "",
       "featured": false,
@@ -5591,7 +5361,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -5620,7 +5390,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -5649,7 +5419,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -5678,7 +5448,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -5707,7 +5477,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -5736,7 +5506,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -5765,7 +5535,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -5794,7 +5564,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -5823,7 +5593,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -5852,7 +5622,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -5881,7 +5651,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -5910,7 +5680,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -5929,7 +5699,7 @@
       "url": "https://www.vortexjazz.co.uk/event/matt-carmichael-2/",
       "source": "Vortex",
       "jazz_venue_listing": true,
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false,
       "collection": "jazz",
       "genre": "Jazz",
@@ -5964,7 +5734,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -5982,7 +5752,7 @@
       "price": "Free",
       "url": "https://www.nationalgallery.org.uk/exhibitions/catharina-van-hemessen",
       "source": "National Gallery",
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false,
       "collection": "exhibition",
       "genre": "",
@@ -6017,7 +5787,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -6046,7 +5816,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -6077,7 +5847,7 @@
       "reasons": [
         "한국 아티스트 관심 목록: ENHYPEN"
       ],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -6108,7 +5878,7 @@
       "reasons": [
         "한국 아티스트 관심 목록: ENHYPEN"
       ],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -6137,7 +5907,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -6168,7 +5938,7 @@
       "reasons": [
         "한국 아티스트 관심 목록: ENHYPEN"
       ],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -6186,7 +5956,7 @@
       "price": "",
       "url": "https://thephotographersgallery.org.uk/whats-on/sirkka-liisa-konttinen-northern-light",
       "source": "The Photographers' Gallery",
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false,
       "collection": "exhibition",
       "genre": "",
@@ -6210,7 +5980,7 @@
       "price": "",
       "url": "https://thephotographersgallery.org.uk/whats-on/deutsche-borse-photography-foundation-prize-2027",
       "source": "The Photographers' Gallery",
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false,
       "collection": "exhibition",
       "genre": "",
@@ -6235,7 +6005,7 @@
       "url": "https://www.vortexjazz.co.uk/event/smiodair/",
       "source": "Vortex",
       "jazz_venue_listing": true,
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false,
       "collection": "jazz",
       "genre": "Jazz",
@@ -6270,7 +6040,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -6288,7 +6058,7 @@
       "price": "",
       "url": "https://www.whitechapelgallery.org/exhibitions/through-holes-in-the-clouds/",
       "source": "Whitechapel Gallery",
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false,
       "collection": "exhibition",
       "genre": "",
@@ -6323,7 +6093,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -6341,7 +6111,7 @@
       "price": "£",
       "url": "https://www.nationalgallery.org.uk/exhibitions/german-expressionism-modern-painting-1900-1918",
       "source": "National Gallery",
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false,
       "collection": "exhibition",
       "genre": "",
@@ -6376,7 +6146,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -6406,7 +6176,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -6435,7 +6205,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -6464,7 +6234,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -6494,7 +6264,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -6523,7 +6293,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -6552,7 +6322,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -6582,7 +6352,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -6611,7 +6381,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -6640,7 +6410,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -6670,7 +6440,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -6700,7 +6470,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -6729,7 +6499,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -6758,7 +6528,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -6776,8 +6546,8 @@
       "price": "",
       "url": "https://www.tate.org.uk/whats-on/tate-britain/sonia-boyce",
       "source": "Tate",
-      "last_seen": "2026-12-09T19:59:40+00:00",
-      "stale": true,
+      "last_seen": "2026-12-11T22:54:31+00:00",
+      "stale": false,
       "collection": "exhibition",
       "genre": "",
       "featured": false,
@@ -6813,7 +6583,7 @@
       "reasons": [
         "한국 아티스트 관심 목록: Silica Gel"
       ],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -6844,7 +6614,7 @@
       "reasons": [
         "한국 아티스트 관심 목록: ATEEZ"
       ],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -6875,7 +6645,7 @@
       "reasons": [
         "한국 아티스트 관심 목록: ATEEZ"
       ],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -6906,7 +6676,7 @@
       "reasons": [
         "한국 아티스트 관심 목록: BABYMONSTER"
       ],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -6937,7 +6707,7 @@
       "reasons": [
         "한국 아티스트 관심 목록: ATEEZ"
       ],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -6968,7 +6738,7 @@
       "reasons": [
         "한국 아티스트 관심 목록: ATEEZ"
       ],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -6997,7 +6767,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -7026,7 +6796,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -7079,7 +6849,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -7108,7 +6878,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -7137,32 +6907,8 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
-    },
-    {
-      "id": "f8050570a1a8",
-      "category": "exhibition",
-      "title": "Van Eyck: The Portraits",
-      "subtitle": "",
-      "type": "Exhibition",
-      "venue": "National Gallery",
-      "area": "London",
-      "date_text": "Until 11 April 2027",
-      "start": null,
-      "end": "2027-04-11",
-      "time": "",
-      "price": "£",
-      "url": "https://www.nationalgallery.org.uk/exhibitions/van-eyck-the-portraits",
-      "source": "National Gallery",
-      "last_seen": "2026-12-10T21:58:46+00:00",
-      "stale": false,
-      "collection": "exhibition",
-      "genre": "",
-      "featured": false,
-      "reasons": [
-        "런던 전시"
-      ]
     },
     {
       "id": "29761da9242c",
@@ -7179,8 +6925,32 @@
       "price": "",
       "url": "https://www.tate.org.uk/whats-on/tate-britain/vanessa-bell-and-duncan-grant",
       "source": "Tate",
-      "last_seen": "2026-12-09T19:59:40+00:00",
-      "stale": true,
+      "last_seen": "2026-12-11T22:54:31+00:00",
+      "stale": false,
+      "collection": "exhibition",
+      "genre": "",
+      "featured": false,
+      "reasons": [
+        "런던 전시"
+      ]
+    },
+    {
+      "id": "f8050570a1a8",
+      "category": "exhibition",
+      "title": "Van Eyck: The Portraits",
+      "subtitle": "",
+      "type": "Exhibition",
+      "venue": "National Gallery",
+      "area": "London",
+      "date_text": "Until 11 April 2027",
+      "start": null,
+      "end": "2027-04-11",
+      "time": "",
+      "price": "£",
+      "url": "https://www.nationalgallery.org.uk/exhibitions/van-eyck-the-portraits",
+      "source": "National Gallery",
+      "last_seen": "2026-12-11T22:54:31+00:00",
+      "stale": false,
       "collection": "exhibition",
       "genre": "",
       "featured": false,
@@ -7214,7 +6984,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -7244,7 +7014,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -7273,7 +7043,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -7302,7 +7072,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -7332,7 +7102,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -7361,7 +7131,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -7390,7 +7160,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -7419,7 +7189,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -7448,7 +7218,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -7466,8 +7236,8 @@
       "price": "",
       "url": "https://www.tate.org.uk/whats-on/tate-modern/julio-le-parc",
       "source": "Tate",
-      "last_seen": "2026-12-09T19:59:40+00:00",
-      "stale": true,
+      "last_seen": "2026-12-11T22:54:31+00:00",
+      "stale": false,
       "collection": "exhibition",
       "genre": "",
       "featured": false,
@@ -7501,7 +7271,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -7519,7 +7289,7 @@
       "price": "Weekday £25.00 / Weekend £27.00",
       "url": "https://www.vam.ac.uk/exhibitions/constantinople-to-istanbul-one-city-two-empires",
       "source": "V&A",
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false,
       "collection": "exhibition",
       "genre": "",
@@ -7557,7 +7327,7 @@
       "reasons": [
         "유명 아티스트 관심 목록: Rod Stewart"
       ],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -7586,7 +7356,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -7616,7 +7386,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -7648,7 +7418,7 @@
       "reasons": [
         "유명 아티스트 관심 목록: Rod Stewart"
       ],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -7680,7 +7450,7 @@
       "reasons": [
         "유명 아티스트 관심 목록: Rod Stewart"
       ],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -7711,7 +7481,7 @@
       "reasons": [
         "유명 아티스트 관심 목록: Eric Clapton"
       ],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -7763,7 +7533,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -7792,7 +7562,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -7823,7 +7593,7 @@
       "reasons": [
         "유명 아티스트 관심 목록: Eric Clapton"
       ],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -7841,7 +7611,7 @@
       "price": "Free",
       "url": "https://www.nationalgallery.org.uk/exhibitions/collected",
       "source": "National Gallery",
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false,
       "collection": "exhibition",
       "genre": "",
@@ -7878,7 +7648,7 @@
       "reasons": [
         "유명 아티스트 관심 목록: Eric Clapton"
       ],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -7909,7 +7679,7 @@
       "reasons": [
         "유명 아티스트 관심 목록: Eric Clapton"
       ],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -7963,7 +7733,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -7994,7 +7764,7 @@
       "reasons": [
         "한국 아티스트 관심 목록: HYUKOH"
       ],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -8012,7 +7782,7 @@
       "price": "Free",
       "url": "https://www.nationalgallery.org.uk/exhibitions/frankenthaler-and-bassano",
       "source": "National Gallery",
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false,
       "collection": "exhibition",
       "genre": "",
@@ -8050,7 +7820,7 @@
       "reasons": [
         "유명 아티스트 관심 목록: U2"
       ],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -8079,7 +7849,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -8111,7 +7881,7 @@
       "reasons": [
         "유명 아티스트 관심 목록: U2"
       ],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -8143,7 +7913,7 @@
       "reasons": [
         "유명 아티스트 관심 목록: U2"
       ],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -8175,7 +7945,7 @@
       "reasons": [
         "유명 아티스트 관심 목록: Bon Jovi"
       ],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -8207,7 +7977,7 @@
       "reasons": [
         "유명 아티스트 관심 목록: Bon Jovi"
       ],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -8239,7 +8009,7 @@
       "reasons": [
         "유명 아티스트 관심 목록: U2"
       ],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -8269,7 +8039,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -8301,7 +8071,7 @@
       "reasons": [
         "유명 아티스트 관심 목록: Muse"
       ],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -8333,7 +8103,7 @@
       "reasons": [
         "유명 아티스트 관심 목록: Muse"
       ],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -8362,7 +8132,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -8391,7 +8161,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -8423,7 +8193,7 @@
       "reasons": [
         "유명 아티스트 관심 목록: Billie Eilish"
       ],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -8455,7 +8225,7 @@
       "reasons": [
         "유명 아티스트 관심 목록: Billie Eilish"
       ],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -8484,7 +8254,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -8513,7 +8283,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -8543,7 +8313,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -8595,7 +8365,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -8626,7 +8396,7 @@
       "reasons": [
         "한국 아티스트 관심 목록: Stray Kids"
       ],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -8657,7 +8427,7 @@
       "reasons": [
         "한국 아티스트 관심 목록: Stray Kids"
       ],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -8736,7 +8506,7 @@
       "reasons": [
         "유명 아티스트 관심 목록: Harry Styles"
       ],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -8768,7 +8538,7 @@
       "reasons": [
         "유명 아티스트 관심 목록: Harry Styles"
       ],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -8800,7 +8570,7 @@
       "reasons": [
         "유명 아티스트 관심 목록: Harry Styles"
       ],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -8833,7 +8603,7 @@
       "reasons": [
         "유명 아티스트 관심 목록: Foo Fighters"
       ],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -8866,7 +8636,7 @@
       "reasons": [
         "유명 아티스트 관심 목록: Foo Fighters"
       ],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -8895,7 +8665,7 @@
       "collection": "jazz",
       "featured": false,
       "reasons": [],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -8913,7 +8683,7 @@
       "price": "£",
       "url": "https://www.nationalgallery.org.uk/exhibitions/piero-della-francesca",
       "source": "National Gallery",
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false,
       "collection": "exhibition",
       "genre": "",
@@ -8973,7 +8743,7 @@
       "reasons": [
         "K-pop 장르로 분류된 공연"
       ],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -9004,7 +8774,7 @@
       "reasons": [
         "K-pop 장르로 분류된 공연"
       ],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
@@ -9035,7 +8805,7 @@
       "reasons": [
         "K-pop 장르로 분류된 공연"
       ],
-      "last_seen": "2026-12-10T21:58:46+00:00",
+      "last_seen": "2026-12-11T22:54:31+00:00",
       "stale": false
     },
     {
